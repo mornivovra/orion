@@ -55,6 +55,31 @@ npm install
 npm run dev
 ```
 
+From the repository root, use these convenience commands:
+
+```powershell
+python -m pytest
+python -m ruff check backend
+python -m mypy backend/src
+npm.cmd run build
+npm.cmd run audit
+```
+
+The backend package lives under `backend/`, and the frontend package lives under `frontend/`.
+If you run tool-specific commands directly, run them from the matching folder:
+
+```powershell
+cd C:\orion\repo\backend
+python -m pytest
+python -m ruff check .
+python -m mypy src
+
+cd C:\orion\repo\frontend
+npm.cmd install
+npm.cmd run build
+npm.cmd audit --omit=dev
+```
+
 Full stack:
 
 ```powershell
