@@ -86,6 +86,15 @@ Full stack:
 docker compose up --build
 ```
 
+The Docker API publishes to `http://localhost:8001` by default to avoid collisions
+with a locally running `uvicorn` process on port `8000`. To use a different host
+port, set `ORION_API_PORT` before starting Compose:
+
+```powershell
+$env:ORION_API_PORT="8010"
+docker compose up --build
+```
+
 ## Guiding Principles
 
 - Security first

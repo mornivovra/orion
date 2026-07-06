@@ -4,7 +4,7 @@ services:
       context: ./backend
     env_file: .env.example
     ports:
-      - "8000:8000"
+      - "${ORION_API_PORT:-8001}:8000"
     depends_on:
       - postgres
       - redis
